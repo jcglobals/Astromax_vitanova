@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Astromax — VitaNova Life</title>
+  <meta name="description" content="Astromax: antiinflamatorio natural para molestias digestivas. Mejora la digestión y desintoxica hígado y páncreas. Distribuidores oficiales Shaddai en Perú.">
+  <meta property="og:title" content="Astromax — VitaNova Life">
+  <meta property="og:description" content="¡Las mejores comidas se hicieron para disfrutar, ¿qué te impide?!">
+  <meta property="og:type" content="product">
+  <meta property="og:image" content="images/astromax.jpg">
+  <meta property="og:locale" content="es_PE">
+  <meta property="product:price:amount" content="165">
+  <meta property="product:price:currency" content="PEN">
+  <style>
+    :root {
+      --teal: #2fa99b;
+      --teal-dark: #1f7a70;
+      --magenta: #d4145a;
+      --indigo: #5f6db3;
+      --ink: #1f2a37;
+      --muted: #5b6672;
+      --bg: #ffffff;
+      --soft: #f1f8f7;
+      --line: #dfe8e6;
+      --radius: 18px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #eef3f2;
+        --muted: #a9b6b3;
+        --bg: #0f1716;
+        --soft: #16221f;
+        --line: #26362f;
+        --teal: #43c0b1;
+        --indigo: #93a0e6;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+    header.top { border-bottom: 1px solid var(--line); }
+    header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { font-weight: 800; letter-spacing: .3px; text-decoration: none; color: var(--teal-dark); }
+    .brand span { color: var(--magenta); }
+    nav a { margin-left: 18px; text-decoration: none; color: var(--muted); font-size: .95rem; }
+    nav a:hover { color: var(--teal); }
+    @media (max-width: 640px) { nav { display: none; } }
+
+    .crumbs { font-size: .85rem; color: var(--muted); padding: 16px 0 0; }
+    .crumbs a { text-decoration: none; }
+    .crumbs a:hover { text-decoration: underline; }
+
+    .hero { display: grid; grid-template-columns: 1fr; gap: 32px; padding: 24px 0 48px; align-items: start; }
+    @media (min-width: 820px) { .hero { grid-template-columns: 1fr 1fr; gap: 56px; padding-top: 32px; } }
+
+    .gallery figure { margin: 0; background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+    .gallery img { display: block; width: 100%; height: auto; }
+    .gallery figcaption { font-size: .8rem; color: var(--muted); padding: 10px 14px; }
+
+    .tag { display: inline-block; background: var(--soft); color: var(--teal-dark); border: 1px solid var(--line); padding: 4px 12px; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+    @media (prefers-color-scheme: dark) { .tag { color: var(--teal); } }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 14px 0 8px; }
+    .tagline { color: var(--indigo); font-size: 1.15rem; margin: 0 0 20px; font-weight: 500; }
+    .price { font-size: 2.2rem; font-weight: 800; color: var(--magenta); margin: 0; }
+    .price small { font-size: .9rem; font-weight: 500; color: var(--muted); margin-left: 8px; }
+    .lead { margin: 18px 0; }
+
+    .benefits { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 10px; }
+    .benefits li { display: flex; gap: 10px; align-items: flex-start; }
+    .benefits li::before { content: "✓"; flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--teal); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: .8rem; margin-top: 2px; }
+
+    .subscribe { background: var(--soft); border: 1px dashed var(--teal); border-radius: 14px; padding: 14px 16px; margin: 0 0 20px; }
+    .subscribe strong { color: var(--teal-dark); }
+    @media (prefers-color-scheme: dark) { .subscribe strong { color: var(--teal); } }
+
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 24px; border-radius: 999px; font-weight: 700; text-decoration: none; border: 2px solid transparent; cursor: pointer; font-size: 1rem; }
+    .btn-primary { background: var(--magenta); color: #fff; }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-ghost { border-color: var(--teal); color: var(--teal-dark); background: transparent; }
+    @media (prefers-color-scheme: dark) { .btn-ghost { color: var(--teal); } }
+    .btn-ghost:hover { background: var(--soft); }
+
+    section.block { padding: 40px 0; border-top: 1px solid var(--line); }
+    section.block h2 { margin: 0 0 18px; font-size: 1.6rem; }
+    .cols { display: grid; gap: 28px; }
+    @media (min-width: 820px) { .cols { grid-template-columns: 1fr 1fr; } }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0 0 12px; list-style: none; }
+    .chips li { background: var(--soft); border: 1px solid var(--line); padding: 8px 14px; border-radius: 999px; font-size: .95rem; }
+
+    table.spec { width: 100%; border-collapse: collapse; }
+    table.spec th, table.spec td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    table.spec th { width: 38%; color: var(--muted); font-weight: 600; }
+
+    .steps { counter-reset: s; list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+    .steps li { counter-increment: s; display: flex; gap: 14px; align-items: flex-start; }
+    .steps li::before { content: counter(s); flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--indigo); color: #fff; font-weight: 700; display: grid; place-items: center; }
+
+    .seals { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; }
+    .seal { background: var(--soft); border: 1px solid var(--line); border-radius: 14px; padding: 18px; text-align: center; font-weight: 600; }
+
+    footer { background: var(--soft); border-top: 1px solid var(--line); padding: 36px 0; font-size: .95rem; }
+    footer .grid { display: grid; gap: 24px; }
+    @media (min-width: 720px) { footer .grid { grid-template-columns: 2fr 1fr 1fr; } }
+    footer h3 { margin: 0 0 10px; font-size: 1rem; }
+    footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+    footer a { text-decoration: none; color: var(--muted); }
+    footer a:hover { color: var(--teal); }
+    .legal { margin-top: 24px; font-size: .8rem; color: var(--muted); }
+
+    .float-wa { position: fixed; right: 16px; bottom: 16px; z-index: 10; background: #25d366; color: #fff; padding: 12px 18px; border-radius: 999px; font-weight: 700; text-decoration: none; box-shadow: 0 6px 20px rgba(0,0,0,.2); }
+  </style>
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="https://vitanovalife.lovable.app/">VitaNova <span>Life</span></a>
+      <nav>
+        <a href="https://vitanovalife.lovable.app/productos">Productos</a>
+        <a href="https://vitanovalife.lovable.app/ofertas">Ofertas</a>
+        <a href="https://vitanovalife.lovable.app/quiz">Quiz</a>
+        <a href="https://vitanovalife.lovable.app/nosotros">Nosotros</a>
+        <a href="https://vitanovalife.lovable.app/contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p class="crumbs">
+      <a href="https://vitanovalife.lovable.app/">Inicio</a> /
+      <a href="https://vitanovalife.lovable.app/productos">Productos</a> /
+      Astromax
+    </p>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="gallery">
+        <figure>
+          <img src="images/astromax.jpg" alt="Astromax, doypack de 28 sachets de Shaddai" width="1213" height="1607">
+          <figcaption>Doypack 28 sachets × 7.5 g · Cód. A-021</figcaption>
+        </figure>
+        <!-- TODO: agregar aquí la segunda imagen del producto (images/astromax-2.jpg) -->
+      </div>
+
+      <div>
+        <span class="tag">Línea Lifestyle · Digestivo</span>
+        <h1>Astromax</h1>
+        <p class="tagline">¡Las mejores comidas se hicieron para disfrutar, ¿qué te impide?!</p>
+        <p class="price">S/ 165.00 <small>Doypack · 28 sachets × 7.5 g</small></p>
+
+        <p class="lead">
+          Antiinflamatorio natural pensado para personas con molestias digestivas. Mejora la digestión,
+          desintoxica hígado y páncreas, ayuda a reducir náuseas y reflujo, y favorece la cicatrización de úlceras.
+        </p>
+
+        <ul class="benefits">
+          <li>Mejora la digestión y alivia molestias estomacales</li>
+          <li>Desintoxica hígado y páncreas</li>
+          <li>Reduce la inflamación y promueve el bienestar general</li>
+        </ul>
+
+        <div class="subscribe">
+          <strong>Suscríbete y ahorra 10%.</strong> Recíbelo cada mes. Cancela cuando quieras.
+        </div>
+
+        <div class="cta">
+          <a class="btn btn-primary" href="https://wa.me/51931768746?text=Hola%20VitaNova%2C%20quiero%20pedir%20Astromax%20(A-021)." target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          <a class="btn btn-ghost" href="https://vitanovalife.lovable.app/producto/astromax" target="_blank" rel="noopener">Ver en la tienda</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INGREDIENTES Y USO -->
+    <section class="block">
+      <div class="cols">
+        <div>
+          <h2>Ingredientes</h2>
+          <ul class="chips">
+            <li>Sábila</li>
+            <li>Goji</li>
+            <li>Penca de tuna</li>
+            <li>Kión</li>
+            <li>Sangre de grado</li>
+            <li>Uña de gato</li>
+            <li>Cúrcuma</li>
+          </ul>
+          <p>Liofilizados y endulzados con stevia y yacón.</p>
+        </div>
+        <div>
+          <h2>Modo de uso</h2>
+          <ol class="steps">
+            <li>Disuelve 1 sobre en una taza de agua tibia o fría.</li>
+            <li>Tómalo media hora antes de cada comida principal.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- FICHA TÉCNICA -->
+    <section class="block">
+      <h2>Ficha del producto</h2>
+      <table class="spec">
+        <tr><th>Marca</th><td>Shaddai · distribuido por VitaNova Life</td></tr>
+        <tr><th>Código</th><td>A-021</td></tr>
+        <tr><th>Línea</th><td>Lifestyle</td></tr>
+        <tr><th>Presentación</th><td>Doypack, 28 sachets × 7.5 g (peso neto 210 g)</td></tr>
+        <tr><th>Formato</th><td>Mezcla en polvo liofilizada para bebida instantánea</td></tr>
+        <tr><th>Precio</th><td>S/ 165.00</td></tr>
+        <tr><th>Envíos</th><td>A todo el Perú</td></tr>
+      </table>
+    </section>
+
+    <!-- SELLOS -->
+    <section class="block">
+      <h2>Calidad respaldada</h2>
+      <div class="seals">
+        <div class="seal">100% Natural</div>
+        <div class="seal">Reg. DIGEMID</div>
+        <div class="seal">Buenas Prácticas GMP</div>
+        <div class="seal">Calidad Shaddai</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <h3>VitaNova Life</h3>
+          <p>Distribuidores oficiales Shaddai de salud y bienestar. Llevamos productos premium a cada rincón del Perú.</p>
+        </div>
+        <div>
+          <h3>Oportunidad</h3>
+          <ul>
+            <li><a href="https://vitanovalife.lovable.app/distribuidores">Sé un distribuidor</a></li>
+            <li><a href="https://vitanovalife.lovable.app/nosotros">Nosotros</a></li>
+            <li><a href="https://vitanovalife.lovable.app/blog">Blog de bienestar</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Ayuda</h3>
+          <ul>
+            <li><a href="mailto:Contactovitanovalife@gmail.com">Contactovitanovalife@gmail.com</a></li>
+            <li><a href="https://wa.me/51931768746">+51 931 768 746</a></li>
+            <li><a href="https://web.facebook.com/vitanovalifeoficial">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal">
+        © 2026 VitaNova Life — Shaddai Distribuidores. Todos los derechos reservados.
+        Este producto no es un medicamento. Consulta a un profesional de salud antes de usarlo,
+        especialmente si estás embarazada, en lactancia o bajo tratamiento médico.
+      </p>
+    </div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/51931768746?text=Hola%20VitaNova%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Astromax." target="_blank" rel="noopener">WhatsApp</a>
+
+</body>
+</html>
