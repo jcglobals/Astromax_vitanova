@@ -55,8 +55,8 @@ Disolver 1 sobre en una taza de agua tibia o fría, media hora antes de cada com
 
 | Archivo | Descripción |
 |---|---|
-| `images/astromax.jpg` | Imagen oficial del catálogo Shaddai Edición 2026 |
-| `images/astromax-ingredientes.jpg` | Foto del doypack rodeado de sus ingredientes (versión actualizada del catálogo) |
+| `images/astromax-ingredientes.jpg` | Imagen principal: foto del doypack rodeado de sus ingredientes (versión actualizada del catálogo) |
+| `images/astromax.jpg` | Imagen secundaria: afiche oficial del catálogo Shaddai Edición 2026 |
 
 ## Fuente de los datos
 
